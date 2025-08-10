@@ -3,6 +3,11 @@ padding: 0;margin: 0;
 box-sizing: border-box;
 }
 
+html{
+    font-size: 62.5%;
+}
+
+
 body{
     background-color: slateblue;
 display: flex;
@@ -11,24 +16,24 @@ height: 100vh;
 align-items: center;}
 
 .cup{
-    height: 300px;
-    width: 300px;
+    height: 30rem;
+    width: 30rem;
     border: 5px solid yellow;
     position: absolute;
     /* left: 3%;
     top: 40%; */
-    border-radius: 10px 10px 60px 60px;
+    border-radius: 10px 10px 6rem 6rem;
     background-color: rgb(221, 221, 68);
 }
 .cup::before{
     content: "";
     position: absolute;
-    height:100px;
-    width: 100px;
-    border: 20px solid yellow;
-    left:250px;
-    top: 30px;
-    border-radius: 0 30px 80px 0 ;
+    height:10rem;
+    width: 10rem;
+    border: 2rem solid yellow;
+    left:25rem;
+    top: 3rem;
+    border-radius: 0 3rem 8rem 0 ;
     /* background-color: peru; */
     z-index: -1;
 }
@@ -36,71 +41,121 @@ align-items: center;}
 .cup::after{
     content: "";
     position: absolute;
-    height: 5px;
-    width: 500px;
+    height: .5rem;
+    width: 50rem;
     background-color: black;
-   left: -30%;
-   bottom: -6px; 
+   left: -10rem;
+   bottom: -.5rem; 
 }
 
 .smoke{
     position: absolute;
-    height: 40px;
-    width:250px;
+    height: 2rem;
+    width:25rem;
     background-color: #fff;
-    left: 20px;
-    animation: raise 3s linear infinite;
-    border-radius: 30px;
+    left: 2rem;
+    animation: raise 6s linear infinite;
+    border-radius: 3rem;
     z-index: -2;
-
+    filter: blur(10px);
 }
 
+.smoke2 ,.smoke3 ,.smoke4 {
+    position: absolute;
+    height: 2rem;
+    width:24rem;
+    background-color: #fff;
+    left: 2rem;
+    animation: raise 6s linear infinite 2s ;
+    border-radius: 3rem;
+    z-index: -2;
+    filter: blur(10px);
+}
+
+.smoke3{
+    animation: raise 6s linear infinite 3s ;
+
+}
+.smoke3{
+    animation: raise 6s linear infinite 4s ;
+
+}
 
 img{
     /* height: 80px; */
-    width: 250px;
+    width: 25rem;
     position: absolute;
-    left: 20px;
+    left: 2rem;
 }
+
+
+@media (max-width:87.5rem) {
+    html{
+        font-size:63%;;
+    }
+}
+@media (max-width:75rem) {
+    html{
+        font-size: 50%;;
+    }
+}
+@media (max-width:62rem) {
+    html{
+        font-size: 45%;;
+    }
+}
+@media (max-width:48rem) {
+    html{
+        font-size: 35%;;
+    }
+}
+@media (max-width:36rem) {
+    html{
+        font-size:  28%;;
+    }
+}
+
+
+
 @keyframes raise{
     0%{
-        transform: translateY(0px);
-        opacity: 1;
-            height: 40px;
-    width:220px;
-    left: 20px;
+        transform: translateY(-0rem);
+        opacity: .5;
+
+    width:18rem;
+    left: 5rem;
 
     }
     20%{
-        transform: translateY(-70px) ;
-        opacity: .8;
-            height: 40px;
-    width:180px;
-    left: 50px;
+        transform: translateY(-5rem) ;
+        opacity: .5;
+            /* height: 4rem; */
+    width:18rem;
+    left: 5rem;
 
     }
     40%{
-        transform: translateY(-100px);
-        opacity: .6;
-            height: 40px;
-    width:140px;
-    left: 60px;
+        transform: translateY(-10rem);
+        opacity: .5;
+            /* height: 4rem; */
+    width:14rem;
+    left: 6rem;
 
     }
     60%{
-        transform: translateY(-130px) ;
+        transform: translateY(-13rem) ;
         opacity: .3;
-            height: 40px;
-    width:90px;
-    left: 80px;
+            /* height: 4rem; */
+    width:9rem;
+    left: 8rem;
 
     }
     100%{
-        transform: translateY(-200px) ;
+        transform: translateY(-20rem) ;
         opacity: 0;
-            height: 40px;
+            /* height: 4rem; */
     width:0px;
-    left: 120px;
+    left: 12rem;
 
     }
 }
